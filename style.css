@@ -1,0 +1,66 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffe6f9;
+    font-family: 'segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+h1 {
+    color: #dc3ce7;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    text-align: center;
+}
+.button-box{
+display: flex;
+justify-content: center;
+gap: 20px;
+}
+button{
+    font-size: 1.2rem;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.1s ease;
+
+}
+#no-btn {
+    background-color: royalblue;
+    color: white;
+    position: relative;
+}
+#yes-btn {
+    background-color: rgb(242, 255, 240);
+    color: black;
+    position: relative;
+    
+}
+.planner-form {
+    display: flex;
+    flex-direction: column;
+    text-align: column;
+    gap: 10px;
+    width: 100%;
+    min-width: 280px;
+}
+.planner-form label {
+    font-weight: bold;
+    color: aqua;
+    margin-top: 5px;
+    font-size: 0.9rem;
+}
+.planner-form select, .planner-form input {
+    padding: auto;
+    border: 2px solid #ffe6f9;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    background-color: white;
+}

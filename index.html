@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Important Notice! 💌</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container" id="main-card">
+        <div id="question-screen" class="step">
+            <h1>will you go out with me? 🤩 🤩</h1>
+            
+            <p id="guilt-trip" style="color: #d63031; font-weight: bold; min-height: 60px; margin-top: 10px; font-size: 1.1rem;"></p>
+            
+            <div class="button-box">
+                <button id="yes-btn">yes</button>
+                <button id="no-btn">No</button>
+            </div>
+        </div>
+
+        <div id="step-place" class="step" style="display: none;">
+            <h1>First things first... 📍</h1>
+            <p style="color: #666; margin-bottom: 20px;">Where should we hang out?</p>
+            <div class="planner-form">
+                <select id="place-choice">
+                    <option value="East Park Mall">East Park Mall 🛍️</option>
+                    <option value="Levy Junction">Levy Junction Mall 🏢</option>
+                    <option value="Picnic Somewhere">Picnic Somewhere 🌲</option>
+                </select>
+                <button id="next-to-food-btn" style="background-color: #2ecc71; color: white; margin-top: 20px;">Next ➡️</button>
+            </div>
+        </div>
+
+        <div id="step-food" class="step" style="display: none;">
+            <h1>Next up... 🍕</h1>
+            <p style="color: #666; margin-bottom: 20px;">What are we eating?</p>
+            <div class="planner-form">
+                <select id="food-choice">
+                    <option value="Pizza & Wings">Pizza & Wings 🍕</option>
+                    <option value="Burgers & Fries">Burgers & Fries 🍔</option>
+                    <option value="Ice Cream & Dessert">Just Ice Cream 🍦</option>
+                </select>
+                <button id="next-to-date-btn" style="background-color: #2ecc71; color: white; margin-top: 20px;">Next ➡️</button>
+            </div>
+        </div>
+
+        <div id="step-date" class="step" style="display: none;">
+            <h1>thursday or friday! 🗓️</h1>
+            <p style="color: #666; margin-bottom: 20px;">When are you free?</p>
+            <div class="planner-form">
+                <label style="text-align: left; font-weight: bold;">Pick a date:</label>
+                <input type="date" id="date-choice" min="2026-06-12" max="2026-06-13">
+
+                <label style="text-align: left; font-weight: bold; margin-top: 10px;">Pick a time:</label>
+                <input type="time" id="time-choice">
+
+                <button id="submit-plan-btn" style="background-color: #2ecc71; color: white; margin-top: 20px;">Lock it in! 🔒</button>
+            </div>
+        </div>
+
+        <div id="final-screen" class="step" style="display: none;">
+            <h1>It's a Date! 🎉</h1>
+            <div id="summary-box" style="text-align: left; background: white; padding: 20px; border-radius: 15px; margin-top: 20px; color: #2d3436; box-shadow: 0 4px 10px rgba(0,0,0,0.05);"></div>
+            <p style="margin-top: 25px; font-weight: bold; color: #d63031; font-size: 1.2rem;">Can't wait! ❤️</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
